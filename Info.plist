@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>ClaudeUsage</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.claudeusage.app</string>
+    <key>CFBundleName</key>
+    <string>ClaudeUsage</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <!-- Nessuna icona nel Dock -->
+    <key>LSUIElement</key>
+    <true/>
+    <!-- Minimo macOS 12 -->
+    <key>LSMinimumSystemVersion</key>
+    <string>12.0</string>
+    <!-- Permessi di rete -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+</dict>
+</plist>
